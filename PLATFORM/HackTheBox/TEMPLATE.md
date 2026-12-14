@@ -1,101 +1,35 @@
-# <Machine Name>
+# Don't Overreact
 
-| | |
-|---|---|
-| **Platform** | HackTheBox |
-| **Type** | <Machine / Challenge / Sherlock> |
-| **OS** | <Linux / Windows / FreeBSD> |
-| **Difficulty** | <Easy / Medium / Hard / Insane> |
-| **Release** | <YYYY-MM-DD> |
-| **Solved** | <YYYY-MM-DD> |
-| **Status** | <Active / Retired> |
-| **IP** | `10.10.11.xxx` |
+|                |            |     |
+| -------------- | ---------- | --- |
+| **Platform**   | HackTheBox |     |
+| **Type**       | Challenge  |     |
+| **OS**         | Android    |     |
+| **Difficulty** | Very Easy  |     |
+| **Release**    |            |     |
+| **Solved**     | 2026-12-14 |     |
+| **Status**     | Retired    |     |
+| **IP**         | 없음         |     |
 
-> ⚠️ HTB 규정상 **Active** 머신의 풀이는 공개하면 안 됩니다. 머신이 **Retired** 된 이후에 push 하세요.
 
 ## TL;DR
 
-<공격 흐름을 한두 줄로 요약>
-
 ```
-Recon → <Foothold 벡터> → <User 획득 방법> → <PrivEsc 벡터> → root
+정적 분석 -> 
 ```
 
 ---
 
-## 1. Recon
+## 1. 정적 분석
 
-### Port Scan
+### Manifest
 
-```bash
-nmap -sC -sV -p- --min-rate 5000 -oN nmap/full 10.10.11.xxx
-```
+![[Pasted image 20261214222101.png]]
 
-```
-PORT   STATE SERVICE VERSION
-22/tcp open  ssh     OpenSSH x.x
-80/tcp open  http    nginx x.x
-```
+- android.permission.INTERNET : 인터넷을 활용하는 코드가 있음
+- awesome : 앱 이름
 
-| Port | Service | Notes |
-|:-----|:--------|:------|
-| 22 | SSH | <버전, 특이사항> |
-| 80 | HTTP | <리다이렉트 도메인 등> |
 
-```bash
-echo "10.10.11.xxx <machine>.htb" | sudo tee -a /etc/hosts
-```
-
-## 2. Enumeration
-
-### <Service / Port>
-
-<웹 페이지 구조, 디렉터리/서브도메인 브루트포스, 기술 스택, 발견한 내용>
-
-```bash
-ffuf -u http://<machine>.htb/FUZZ -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt
-```
-
-## 3. Foothold
-
-### Vulnerability
-
-<취약점 종류, 원인, CVE 등>
-
-### Exploitation
-
-<단계별 익스플로잇 과정>
-
-```bash
-# payload / commands
-```
-
-## 4. User
-
-<초기 쉘에서 user 계정으로 이동한 과정 (크리덴셜 발견, lateral movement 등)>
-
-```bash
-# commands
-```
-
-## 5. Privilege Escalation
-
-### Enumeration
-
-```bash
-sudo -l
-find / -perm -4000 -type f 2>/dev/null
-```
-
-<linpeas / winPEAS 결과 중 주목한 부분>
-
-### Exploitation
-
-<root / Administrator 권한 획득 과정>
-
-```bash
-# commands
-```
 
 ## Flags
 
