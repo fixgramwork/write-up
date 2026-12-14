@@ -5,3 +5,6 @@
 _Drafts/
 
 .trash/
+
+# Obsidian-only templates with QuickAdd pickers (public TEMPLATE.md stays clean)
+_Templates/
