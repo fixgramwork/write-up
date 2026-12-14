@@ -1,0 +1,7 @@
+# Obsidian local config/plugins (not part of the published write-ups)
+.obsidian/
+
+# Private drafts - e.g. HTB Active machines must not be published
+_Drafts/
+
+.trash/
