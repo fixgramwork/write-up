@@ -22,40 +22,18 @@
 
 ## 1. 정적 분석
 
-### Manifest
-
-![[Pasted image 20261214222101.png]]
-
-- android.permission.INTERNET : 인터넷을 활용하는 코드가 있음
-- awesome : 앱 이름
 
 
 
 ## Flags
 
-<details>
-<summary>user.txt</summary>
 
-```
-<hash>
-```
-
-</details>
-
-<details>
-<summary>root.txt</summary>
-
-```
-<hash>
-```
-
-</details>
 
 ## Credentials
 
-| User | Password / Hash | Source |
-|:-----|:----------------|:-------|
-| <user> | <password> | <어디서 발견했는지> |
+| User   | Password / Hash | Source      |
+| :----- | :-------------- | :---------- |
+| <user> | <password>      | <어디서 발견했는지> |
 
 ## Lessons Learned
 
