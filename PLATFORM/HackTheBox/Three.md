@@ -1,15 +1,15 @@
-# Don't Overreact
+# Three
 
-|                |            |     |
-| -------------- | ---------- | --- |
-| **Platform**   | HackTheBox |     |
-| **Type**       | Challenge  |     |
-| **OS**         | Android    |     |
-| **Difficulty** | Very Easy  |     |
-| **Release**    |            |     |
-| **Solved**     | 2026-12-14 |     |
-| **Status**     | Retired    |     |
-| **IP**         | 없음         |     |
+|                |              |     |
+| -------------- | ------------ | --- |
+| **Platform**   | HackTheBox   |     |
+| **Type**       | Challenge    |     |
+| **OS**         | Linux        |     |
+| **Difficulty** | Very Easy    |     |
+| **Release**    |              |     |
+| **Solved**     | 2026-12-17   |     |
+| **Status**     | Retired      |     |
+| **IP**         | 10.129.89.18 |     |
 
 
 ## TL;DR

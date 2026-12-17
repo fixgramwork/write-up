@@ -17,4 +17,4 @@ No challenge write-ups have been added yet.
 
 ---
 
-[⬅ Back to Dreamhack](../README.md) · [Write-up Template](../../../TEMPLATE.md)
+[⬅ Back to Dreamhack](../README.md) · [Write-up Template](Three.md)

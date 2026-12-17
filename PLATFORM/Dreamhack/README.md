@@ -14,7 +14,7 @@ A personal archive of solutions and study notes from [Dreamhack](https://dreamha
 
 [Web](./Web/README.md) · [Pwn](./Pwn/README.md) · [Reversing](./Rev/README.md) · [Crypto](./Cry/README.md)
 
-[Write-up Template](../../TEMPLATE.md) · [Repository Home](../../README.md)
+[Write-up Template](Three.md) · [Repository Home](../../README.md)
 
 </div>
 

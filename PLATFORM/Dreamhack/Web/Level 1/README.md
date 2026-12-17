@@ -13,4 +13,4 @@ No challenge write-ups have been added yet.
 
 ---
 
-[⬅ Back to Web](../README.md) · [Dreamhack Home](../../README.md) · [Write-up Template](../../../../TEMPLATE.md)
+[⬅ Back to Web](../README.md) · [Dreamhack Home](../../README.md) · [Write-up Template](Three.md)
